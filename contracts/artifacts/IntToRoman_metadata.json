@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.28+commit.7893614a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "num",
+						"type": "uint256"
+					}
+				],
+				"name": "toRoman",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Intoroman.sol": "IntToRoman"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Intoroman.sol": {
+			"keccak256": "0xf3930f4b8851126887b43d9ec07fccacd2f6c7c6b6ec7075405931870e47a9d8",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://023c76120e266580caa7ba6dea7558b69e9af22eacd0f75075408e4aa6f33f31",
+				"dweb:/ipfs/QmSVm9FU31NESa6tD9qM9oaqA8qNP7UYDPX5tTHot92oH1"
+			]
+		}
+	},
+	"version": 1
+}

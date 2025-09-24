@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.28+commit.7893614a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "s",
+						"type": "string"
+					}
+				],
+				"name": "fromRoman",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"RomanToInt.sol": "RomanToInt"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"RomanToInt.sol": {
+			"keccak256": "0x64fd1542b7fcd339f2d7c72f14cf830c84ed5c9ca92e1c9bf8491e791280d7ba",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://5ea48de39ff65de0b1b7fbfc8588c3f7582e77f6e96d76f020d118e6b247d21b",
+				"dweb:/ipfs/QmUibQVnpvACKHbe2f8tBdrq4wqhcNgoF7SG23T7i54Dee"
+			]
+		}
+	},
+	"version": 1
+}
